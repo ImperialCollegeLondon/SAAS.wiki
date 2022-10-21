@@ -1,5 +1,6 @@
 ## Best Practices
 [GitHub Best Practices Guide 1](https://www.datree.io/resources/github-best-practices)
+
 [GitHub Best Practices Guide 2](https://docs.github.ncsu.edu/github-best-practices/)
 
 ## Standardized Commits
