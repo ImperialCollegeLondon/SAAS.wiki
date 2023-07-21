@@ -103,11 +103,10 @@
   *  
 
 ***
-9. Calculate Uncertianties
+9. Calculate Uncertainties
 
 ***
 10. Self-absorbtion Tests
-
 
 ***
 11. Output Results
