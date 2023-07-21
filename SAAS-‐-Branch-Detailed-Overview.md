@@ -20,7 +20,7 @@
 
 ***
 
-2. Wavenumber Calibration TODO
+2. Wavenumber Calibration
   * If the wavecorr is in the xgremlin .lin then apply it to the wavenumbers, if not then don't and you can't have the blended line functionality
   * save the calibrated wavenumber as a new column in the linelist dataset
 
