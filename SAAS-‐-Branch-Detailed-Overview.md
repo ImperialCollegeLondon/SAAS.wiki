@@ -82,7 +82,7 @@
 ***
 6. Define Common Intensity Scale
   * User selects a reference line 
-    *this should be a strong line in as many spectra as possible
+    * this should be a strong line in as many spectra as possible
   * set the EW of this reference line to a large number, e.g. 1000
   * scale the EW of every other line to that 
     * multiply each EW by 1000/(strong line EW)
