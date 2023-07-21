@@ -8,6 +8,8 @@
     * interpolate the calibration certificate to the number of data points in the standard lamp spectrum
     * this needs to be on the photons per wavenumber scale
       * so may need to convert certificate data
+    * display a plot of the original certificate data points and the interpolated curve for a sanity check
+    * save the interpolated curve into the hdf group for the spectrum (See plan for location)
 4. Match Information
 
 5. Display Information
