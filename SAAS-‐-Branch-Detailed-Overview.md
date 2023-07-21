@@ -10,9 +10,8 @@
     * calculated A values
     * previously measured lines
     * energy levels
-  * Refer for the hdf file structure for what is needed from each file, what the columns are and what metadata should be saved.
-
-
+    * Refer for the hdf file structure for what is needed from each file, what the columns are and what metadata should be saved
+  * runs sanity checks for all of these files as they are imported to make sure they conform to the standards set out in the documentation and then flag up if somethng isn't right to the user
 
 ***
 
@@ -52,6 +51,13 @@
 
 ***
 4. Match Information
+  * match the calcuated lines to the calibrated observed linelist file
+    * have the user set the matching tolerance
+    * flag any lines that have multiple matches and get the user to decide on identifications
+      * maybe suggest a change of matching tolerance of there are a a lot of multiply identified lines
+  * match the previously observed lines to the calibrated 
+
+
 ***
 5. Display Information
 ***
