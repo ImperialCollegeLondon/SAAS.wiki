@@ -1,5 +1,7 @@
 1. Datafiles into hdf file: 
 
+***
+
 2. Wavenumber Calibration
 
 
@@ -21,16 +23,17 @@
       * get the user to select which will be used for the intensity calibration (default: average)
       * maybe add help notes here to aid with descision
 
+***
 4. Match Information
-
+***
 5. Display Information
-
+***
 6. Define Common Intensity Scale
-
+***
 7. Exclude Problem Lines
-
+***
 8. Run Calculation for Transition Probabilities
-
+***
 9. Self-absorbtion Tests
-
+***
 10. Output Results
