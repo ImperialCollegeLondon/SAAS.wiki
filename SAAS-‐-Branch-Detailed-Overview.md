@@ -59,10 +59,19 @@
   * then have a full calibrated linelist for the spectrum with matched calculated and previously observed lines
   * when displaying this dataset, will need to make it editable
   * consider what are potential issues with the linelist (e.g. snr 50 line w/ log(gf) = -7.9) and how to flag them up
-
+  * this gives an identified linelist for each spectrum in the analysis
 
 ***
 5. Display Information
+  * energy levels and their info
+    * when a level is clicked on, then display all of the lines that have that upper level
+  * plots of each line in each spectrum
+    * if line not found in spectrum, then blank plot
+  * table with all of the lines in each spectrum
+    * line wavenumber, then the spectrum as a header and then snr in that spectrum
+
+
+
 ***
 6. Define Common Intensity Scale
 ***
