@@ -20,7 +20,7 @@
 
 ***
 
-2. Wavenumber Calibration
+2. Wavenumber Calibration TODO
   * Of the spectrum linelist
   * This will be needed for implementation of the blended line seperation fucntionality
 
@@ -87,7 +87,7 @@
   * scale the EW of every other line to that 
     * multiply each EW by 1000/(strong line EW)
   * What happens if the strong line is not in all spectra?
-    * this is all in pyBranch - let's write it out!
+    * this is all in pyBranch - let's write it out! TODO
 
 
 ***
@@ -99,14 +99,14 @@
   
 
 ***
-8. Run Calculation for Transition Probabilities
+8. Run Calculation for Transition Probabilities TODO
   *  
 
 ***
-9. Calculate Uncertainties
+9. Calculate Uncertainties TODO
 
 ***
-10. Self-absorbtion Tests
+10. Self-absorbtion Tests TODO
 
 ***
 11. Output Results
