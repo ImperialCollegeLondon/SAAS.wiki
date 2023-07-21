@@ -11,6 +11,11 @@
     * previously measured lines
     * energy levels
     * Refer for the hdf file structure for what is needed from each file, what the columns are and what metadata should be saved
+  * column headers will be specified in first row of the CSVs for some of the files (e.g. previous lines, calculated lines, energy levels)
+    * users can then add extra columns as well if they would like
+    * needs to be a sanity check here to:
+      * ensure each column has a name
+      * the key columns needed by the program are present
   * runs sanity checks for all of these files as they are imported to make sure they conform to the standards set out in the documentation and then flag up if something isn't right to the user
 
 ***
