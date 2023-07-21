@@ -22,6 +22,15 @@
     * Plot the before and after filtered standard lamp spectra and their average filtered spectrum in a window
       * get the user to select which will be used for the intensity calibration (default: average)
       * maybe add help notes here to aid with descision
+      * add something to the metadata for the main linelist to record which was chosen - maybe with a note?
+  * Generate the response curve:
+    * R = observed spectrum / interpolated calibration certificate data
+    * save this response curve as new dataset
+    * plot the filtered standard lamp spectrum, the interpolated calibration certificate data and the response curve for a sanity check.
+  * Apply the response curve to the linelist datafile:
+    * each wn in the linelist needs to correspond to a datapoint in the response curve, but the linelist doesn't have regular spacing like the response curve.
+      * therefore need to stackoverflow a method for interpolating from a regular to an irregular grid.
+    * this gives the R for each wavenumber in the linelist
 
 ***
 4. Match Information
