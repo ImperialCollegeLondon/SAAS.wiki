@@ -31,6 +31,10 @@
     * each wn in the linelist needs to correspond to a datapoint in the response curve, but the linelist doesn't have regular spacing like the response curve.
       * therefore need to stackoverflow a method for interpolating from a regular to an irregular grid.
     * this gives the R for each wavenumber in the linelist
+    * Calibrate the equivalent widths in the linelist:
+      * divide the original EW by the response curve value, R, for that wavenumber
+    * add these as a column to the linelist datafile
+
 
 ***
 4. Match Information
