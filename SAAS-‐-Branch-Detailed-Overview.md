@@ -67,6 +67,7 @@
     * when a level is clicked on, then display all of the lines that have that upper level
   * plots of each line in each spectrum
     * if line not found in spectrum, then blank plot
+    * plot the line, the voigt fit from the .lin parameters and the residual from that.
   * table with all of the lines in each spectrum
     * line wavenumber, then the spectrum as a header and then snr in that spectrum
 
@@ -85,9 +86,28 @@
 
 ***
 7. Exclude Problem Lines
+  * click on the line plot to exclude it from the calculation
+    * grey out the plot to highlight that it is not being used
+    * have option for adding a comment why the line was excluded?
+  * will need to put a flag in the linelist for that line, showing it was removed
+  
+
 ***
 8. Run Calculation for Transition Probabilities
+  *  
+
 ***
-9. Self-absorbtion Tests
+9. Calculate Uncertianties
+
 ***
-10. Output Results
+10. Self-absorbtion Tests
+
+
+***
+11. Output Results
+  * This will be a menu option
+  * Could allow user to select which columns to output
+    * but maybe want to force certain data to be outputted with results as standard e.g. which spectra were used for each TP
+  * Output to CSV to begin with
+    * can have other formats later
+      * e.g machine readable tables, latex tables etc.
