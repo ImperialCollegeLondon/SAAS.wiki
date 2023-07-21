@@ -16,7 +16,8 @@
 ***
 
 2. Wavenumber Calibration
-
+  * Of the spectrum linelist
+  * This will be needed for implementation of the blended line seperation fucntionality
 
 ***
 
