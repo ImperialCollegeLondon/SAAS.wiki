@@ -1,4 +1,18 @@
 1. Datafiles into hdf file: 
+  * this should be a wizard
+  * Create new hdf file
+    * get user to define save location and save name for file
+  * get user to select the following files:
+    * main spectra
+    * standard lamp spectra
+    * calibration ceritifcate data
+    * .lin file for the main spectrum
+    * calculated A values
+    * previously measured lines
+    * energy levels
+  * Refer for the hdf file structure for what is needed from each file, what the columns are and what metadata should be saved.
+
+
 
 ***
 
