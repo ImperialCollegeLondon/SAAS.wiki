@@ -23,9 +23,12 @@
 2. Wavenumber Calibration TODO
   * If the wavecorr is in the xgremlin .lin then apply it to the wavenumbers, if not then don't and you can't have the blended line functionality
   * save the calibrated wavenumber as a new column in the linelist dataset
+
 ***
+
 2a. Blended line seperation 
   * user right clicks on a plot with a blended feature and selects "blended line" or something like that
+    * only available if wavecorr in the linelist metadata is not zero
   * opens a new window
     * plot the section of spectrum with these two lines in
     * get user to input the Ritz wavenumbers of the two features
