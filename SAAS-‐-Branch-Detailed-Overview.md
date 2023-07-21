@@ -45,7 +45,12 @@
     * for each pair of standard lamp spectra  
     * interpolate the calibration certificate to the number of data points in the standard lamp spectrum
     * this needs to be on the photons per wavenumber scale
-      * so may need to convert certificate data
+      * original certificate data in W per cm^-2 sr^-1 nm^-1
+      * so will need to convert certificate data 
+        * this is original data * wavelength^3
+        * save this as a new column in the calibration certificate dataset
+        * will also need to convert the wavelengths of the certificate to wavenumber
+          * save as another column in the dataset
     * display a plot of the original certificate data points and the interpolated curve for a sanity check
     * save the interpolated curve as a dataset into the hdf group for the spectrum (See plan for location)
   * Filter the before and after standard lamp spectra:
