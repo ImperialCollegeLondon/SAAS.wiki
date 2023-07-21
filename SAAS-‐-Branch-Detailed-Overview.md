@@ -3,8 +3,11 @@
 2. Wavenumber Calibration
 
 3. Intensity Calibration
-* Interpolate Certificate
-
+  * Interpolate calibration certificate:
+    * for each pair of standard lamp spectra  
+    * interpolate the calibration certificate to the number of data points in the standard lamp spectrum
+    * this needs to be on the photons per wavenumber scale
+      * so may need to convert certificate data
 4. Match Information
 
 5. Display Information
