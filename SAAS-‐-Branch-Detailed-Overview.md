@@ -144,7 +144,8 @@
 
 ***
 
-10. Self-absorbtion Tests TODO
+10. Self-absorption Tests 
+  * Plot branching fraction of strongest line as a function of current
 
 ***
 11. Output Results
