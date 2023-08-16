@@ -119,7 +119,7 @@
     * Select a transfer line that is present in both the spectrum without the reference line (transfer spectrum) and in spectra with the reference line.
     * Calculate the weighted average intensity for this line from all the spectra that are rescaled using the reference line.
       * Weighting factor is 1/(unc**2).
-      * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with an uncertainty of 6% (1/(2*0.06^2)) get the same weight.
+      * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with an uncertainty of <6% (1/(2*0.06^2)) get the same weight.
     * Multiply all lines in the transfer spectrum by the weighted average intensity of the transfer line divided by the the intensity of the line in the transfer spectrum.
     * The uncertainty of the transfer line in the transfer spectrum is the quadrature sum of the uncertaity of its uncertainty in that spectrum and the uncertainty of the weighted average.
     * The uncertainty of the other lines in the transfer spectrum is the quadrature sum of its uncertainty in that spectrum and the uncertainty of the transfer line in the transfer spectrum.
@@ -131,15 +131,13 @@
     * have option for adding a comment why the line was excluded?
   * will need to put a flag in the linelist for that line, showing it was removed
   
-
 ***
-8. Run Calculation for Transition Probabilities TODO
+8. Run Calculation for Transition Probabilities
   *  Calculate weighted average of scaled intensities
-    * Weighting factor is 1/(SNR**2).
-    * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with SNR>24, corresponding to an uncertainty of 6% (1/(2*0.06^2)), get the same weight.
+    * Weighting factor is 1/(unc**2).
+    * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with an uncertainty of <6% (1/(2*0.06^2)), get the same weight.
     * Statistical uncertainty is 1/sum(weights)
   * Calculate residuals
-
 
 ***
 9. Calculate Uncertainties TODO
