@@ -135,15 +135,15 @@
 8. Run Calculation for Transition Probabilities
   *  Calculate weighted average of scaled intensities
      * Weighting factor is 1/(unc**2)
-
      * Limit the weighting so that strong lines do not have too large an effect on the result. pybranch sets a limit so that all lines with an uncertainty of <6% (1/(2*0.06^2)), get the same weight.
-     * Statistical uncertainty is 1/sum(weights)
+     * Uncertainty is sqrt(1/sum(weights)). Calibration uncertainty is included in the individual measurement uncertainties.
   * Calculate residuals
+     * Find all the lines in the calculations involving the upper level
+     * The residual is the sum of all the lines that are not observed and multiply by the theoretical lifetime
+     * Assign an uncertainty of 50 % to the residual.
 
 ***
-9. Calculate Uncertainties TODO
 
-***
 10. Self-absorbtion Tests TODO
 
 ***
