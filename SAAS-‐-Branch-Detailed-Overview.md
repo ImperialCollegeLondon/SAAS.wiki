@@ -105,11 +105,21 @@
   * set the EW of this reference line to a large number, e.g. 1000
   * scale the EW of every other line to that 
     * multiply each EW by 1000/(strong line EW)
+  * Calculate uncertainty of lines
+    * Calculate statistical uncertainty from eqn 10 of Sikstrom et al: 1.5/((SNR).sqrt(n))
+      * n is no. points per FWHM = FWHM / resolution 
+    * Calculate calibration uncertainty 
+      * Find the strongest line from that upper level in the spectrum
+      * Calculate the wavenumber separation of the line of interest from the strongest line
+      * Divide wavenumber separation by total width of spectrum
+      * Calculate calibration uncertainty across whole spectrum from repeated measurements of the calibration and the uncertainty from the calibration certificate
+      * Multiply the wavenumber separation by the calibration uncertainty across the whole spectrum
+    * Total uncertainty is quadrature sum of statistical and calibration uncertainty
   * What happens if the strong line is not in all spectra?
     * Select a transfer line that is present in both the spectrum without the reference line (transfer spectrum) and in spectra with the reference line.
     * Calculate the weighted average intensity for this line from all the spectra that are rescaled using the reference line.
-       * Weighting factor is 1/(SNR**2).
-       * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with SNR>24, corresponding to an uncertainty of 6% (1/(2*0.06^2)), get the same weight.
+       * Weighting factor is 1/(unc**2).
+       * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with an uncertainty of 6% (1/(2*0.06^2)) get the same weight.
     * Multiply all lines in the transfer spectrum by the weighted average intensity of the transfer line divided by the the intensity of the line in the transfer spectrum.
     * The uncertainty of the transfer line in the transfer spectrum is the quadrature sum of the uncertaity of its uncertainty in that spectrum and the uncertainty of the weighted average.
     * The uncertainty of the other lines in the transfer spectrum is the quadrature sum of its uncertainty in that spectrum and the uncertainty of the transfer line in the transfer spectrum.
@@ -124,7 +134,13 @@
 
 ***
 8. Run Calculation for Transition Probabilities TODO
-  *  
+  *  Calculate weighted average of scaled intensities
+    * Weighting factor is 1/(SNR**2).
+    * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with SNR>24, corresponding to an uncertainty of 6% (1/(2*0.06^2)), get the same weight.
+    * Statistical uncertainty is 1/sum(weights)
+
+  * Calculate residuals
+
 
 ***
 9. Calculate Uncertainties TODO
