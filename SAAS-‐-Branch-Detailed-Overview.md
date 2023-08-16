@@ -138,7 +138,6 @@
     * Weighting factor is 1/(SNR**2).
     * Limit the weighting so that strong lines do not have too large an effect on the result - pybranch sets a limit so that all lines with SNR>24, corresponding to an uncertainty of 6% (1/(2*0.06^2)), get the same weight.
     * Statistical uncertainty is 1/sum(weights)
-
   * Calculate residuals
 
 
