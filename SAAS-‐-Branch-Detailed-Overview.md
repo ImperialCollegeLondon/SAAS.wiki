@@ -26,7 +26,7 @@
 
 ***
 
-2a. Blended line seperation 
+2a. Blended line separation 
   * user right clicks on a plot with a blended feature and selects "blended line" or something like that
     * only available if wavecorr in the linelist metadata is not zero
   * opens a new window
@@ -53,7 +53,6 @@
     * display a plot of the original certificate data points and the interpolated curve for a sanity check
     * save the interpolated curve as a dataset into the hdf group for the spectrum (See plan for location)
   * Filter the before and after standard lamp spectra:    
-    * Take the average of the before and after standard lamp spectra  
     * First, filter the spectrum to match resolution of the spectrometer used for the calibration. This step is not necessary if the spectrum is a pure continuum.
       * interpolate the spectrum onto a wavelength scale, keeping the number of points similar
       * Filter the spectrum with two boxcars, corresponding to the input and exit slit of the spectrometer used for the calibration. For PTB, this is roughly 0.92 nm and 0.46 nm, determined from the profile of Lyman-alpha.
@@ -63,7 +62,7 @@
       * when user happy, save the filtered spectrum as a new dataset
     * Plot the before and after filtered standard lamp spectra and their average filtered spectrum in a window
       * get the user to select which will be used for the intensity calibration (default: average)
-      * maybe add help notes here to aid with descision
+      * maybe add help notes here to aid with decision
       * add something to the metadata for the main linelist to record which was chosen - maybe with a note?
   * Generate the response curve:
     * R = observed spectrum / interpolated calibration certificate data
