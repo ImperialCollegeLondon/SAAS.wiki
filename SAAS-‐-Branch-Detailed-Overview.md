@@ -42,7 +42,6 @@
 
 3. Intensity Calibration
   * Interpolate calibration certificate:
-    * for each pair of standard lamp spectra  
     * interpolate the calibration certificate to the number of data points in the standard lamp spectrum
     * this needs to be on the photons per wavenumber scale
       * original certificate data in W per cm^-2 sr^-1 nm^-1
@@ -53,8 +52,13 @@
           * save as another column in the dataset
     * display a plot of the original certificate data points and the interpolated curve for a sanity check
     * save the interpolated curve as a dataset into the hdf group for the spectrum (See plan for location)
-  * Filter the before and after standard lamp spectra:
-    * Open a new window with the spectrum and filter options
+  * Filter the before and after standard lamp spectra:    
+    * Take the average of the before and after standard lamp spectra  
+    * First, filter the spectrum to match resolution of the spectrometer used for the calibration. This step is not necessary if the spectrum is a pure continuum.
+      * interpolate the spectrum onto a wavelength scale, keeping the number of points similar
+      * Filter the spectrum with two boxcars, corresponding to the input and exit slit of the spectrometer used for the calibration. For PTB, this is roughly 0.92 nm and 0.46 nm, determined from the profile of Lyman-alpha.
+      * interpolate the spectrum back onto the original wavenumber scale
+    * Open a new window with the spectrum and filter options. (Gaussian filters to reduce noise)
       * plot the spectrum and filter curve
       * when user happy, save the filtered spectrum as a new dataset
     * Plot the before and after filtered standard lamp spectra and their average filtered spectrum in a window
